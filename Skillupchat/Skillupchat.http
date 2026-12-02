@@ -1,6 +1,0 @@
-@Skillupchat_HostAddress = http://localhost:5094
-
-GET {{Skillupchat_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
